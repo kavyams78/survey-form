@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Survey Form</title>
+</head>
+<body>
+    <h1 align="center">Student Survey Form</h1>
+    <form action="submit.html" method="post" autocomplete="on">
+    <fieldset>
+        <legend>Personal Information</legend>
+        <label for="name">Full name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required min="3" max="30">
+        <br> <br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+        <br> <br>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required min="6">
+        <br> <br>
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age" min="18" max="60" required>
+        <br> <br>
+        <label for="dob">Date of Birth</label><br>
+        <input type="date" id="dob" name="dob">
+        <br> <br>
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+        <br> <br>
+    </fieldset>
+    <fieldset>
+        <legend>Survey Questions</legend>
+        <label>Which programming languages do you know?</label><br>
+        <input type="checkbox" name="language" value="HTML"> HTML<br>
+        <input type="checkbox" name="language" value="CSS"> CSS<br>
+        <input type="checkbox" name="language" value="Javascript"> Javascript<br>
+        <input type="checkbox" name="language" value="Python"> Python<br>
+        <input type="checkbox" name="language" value="Java"> Java<br>
+        <label for="branch">Branch:</label><br>
+        <select id="branch" name="branch" required>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>ISE</option>
+        </select>
+        <br> <br>
+        <label for="rating">Rate our website:</label><br>
+        <input type="range" id="rating" name="rating" min="1" max="10">
+        <br> <br>
+        <label for="color">Favourite color:</label><br>
+        <input type="color" id="color" name="color">
+        <br> <br>
+        <label for="resume">Upload resume:</label><br>
+        <input type="file" id="resume" name="resume">
+        <br> <br>
+        <label for="feedback">Feedback:</label><br>
+        <textarea id="feedback" name="feedback" rows="5" cols="40" placeholder="Enter your feedback here"></textarea>
+        <br> <br>
+    </fieldset>
+    <fieldset>
+        <legend>Contact details</legend>
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number">
+        <br> <br>
+        <label for="website">Website:</label><br>
+        <input type="url" id="website" name="website" placeholder="https://example.com">
+        <br> <br>
+    </fieldset>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
